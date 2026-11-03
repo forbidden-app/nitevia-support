@@ -17,11 +17,11 @@ p,li{color:#C6CCD8} strong{color:#EEF0EB} a{color:#96D2CA}
 hr{border-top-color:#232A36} td{border-color:#232A36} .meta{color:#97A0B1}
 }
 </style></head><body>
-<div class="meta">Nitevia · Effective 2026-06-25 · Last updated 2026-11-01</div>
+<div class="meta">Nitevia · Effective 2026-06-25 · Last updated 2026-11-03</div>
 <hr>
 <h2>The short version</h2>
 <p>Nitevia listens while you sleep and figures out what happened — snoring, coughing, restlessness. Every bit of that analysis runs on your device. We have no servers that store your recordings. We don't know who you are. We don't need to.</p>
-<p>Three things can leave your device, and none is about your sleep: anonymous usage data (which screens of the app are opened; you can turn it off in Settings), crash reports if you turn them on, and, if you turn on Weather on Home, your approximate location for the weather. All three are described in §9.</p>
+<p>Three things can leave your device, and none is about your sleep: anonymous usage data (which screens of the app are opened; you can turn it off in Settings), crash reports if you turn them on, and, if you turn on Weather on Home, your approximate location for the weather. All three are described in §9. A suggestion you choose to send from Settings leaves it too (§9).</p>
 <hr>
 <h2>1. Data We Collect</h2>
 <p>Nitevia collects only what's needed to analyze your sleep:</p>
@@ -40,7 +40,7 @@ hr{border-top-color:#232A36} td{border-color:#232A36} .meta{color:#97A0B1}
 <li>A user account (none required, none created)</li>
 <li>Your precise location</li>
 <li>Health records or medical data from other apps or services (Nitevia does not read Apple Health)</li>
-<li>Contacts, photos, or any other app's data</li>
+<li>Contacts, photos, or any other app's data (except a screenshot you choose to attach to a suggestion, §9)</li>
 <li>Advertising identifiers</li>
 <li>Anything about your nights in usage data: no audio, no sounds, no scores, no sleep or recording times, no factors, nothing you typed (the one exception, a short feedback note you choose to send, is described in §9)</li>
 <li>Tracking across other apps or websites, or any advertising profile</li>
@@ -82,6 +82,7 @@ They are never uploaded. They are used only to show you patterns across your own
 <li><strong>Unlimited</strong> — nights stay until you delete them manually or uninstall the app</li>
 </ul><p>You can delete individual sessions or wipe all data at any time from Settings → Data Management.</p>
 <p>Anonymous usage data (§9) is kept by Google Analytics for 14 months from your last activity, then deleted.</p>
+<p>Suggestions you send (§9) are kept for up to 12 months, then deleted.</p>
 <hr>
 <h2>9. Third-Party Services</h2>
 <p><strong>Crash diagnostics — opt-in, OFF by default</strong></p>
@@ -98,8 +99,10 @@ They are never uploaded. They are used only to show you patterns across your own
 <li><strong>What it does NOT collect:</strong> audio recordings, sounds, your Night Score, sleep or recording times and lengths, the factors you tag, your Sleep apnea risk check answers, or anything you type (except the feedback note below). No advertising identifier, and no tracking across other apps or websites.</li>
 <li><strong>Who processes it:</strong> Google Analytics for Firebase, operated by Google LLC.</li>
 <li><strong>Purpose:</strong> improving the app. Never used for advertising or profiling.</li>
-</ul><p>If you answer our in-app feedback question with "Something else" and type a short note (up to 100 characters), that note is sent with this usage data. It is the only text you write that the app ever sends, and it is not sent if usage data is turned off.</p>
+</ul><p>If you answer our in-app feedback question with "Something else" and type a short note (up to 100 characters), that note is sent with this usage data. Apart from a suggestion you choose to send (below), it is the only text you write that the app sends, and it is not sent if usage data is turned off.</p>
 <p>You can turn it off at any time in Settings → Share usage data. Turning it off also deletes anything collected that had not been sent yet, and no usage data is sent after that.</p>
+<p><strong>Suggestions</strong></p>
+<p>If you send a suggestion from Settings, the text you type is stored with the app's version, platform and language, your device model and OS version, your region setting, your plan (free, trial or subscribed) and how many days you have used the app, and a screenshot if you attach one, in Google Firebase (Cloud Firestore), so we can read it. No account, device or analytics identifier is attached. Suggestions are kept for up to 12 months.</p>
 <p><strong>Weather on Home</strong></p>
 <p>If you turn on Weather on Home and allow location access, Nitevia sends your approximate location (rounded to about one kilometre) to Apple Weather (WeatherKit) to show the current weather, sunrise and sunset. It asks at most once every 30 minutes while you use the app, never during a recording and never in the background. Neither your location nor the weather is stored on your device or included in usage data. You can turn it off in Nitevia's settings, or remove location access in iOS Settings, at any time.</p>
 <p><strong>Update check</strong></p>
