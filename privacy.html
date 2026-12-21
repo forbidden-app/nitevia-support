@@ -17,11 +17,11 @@ p,li{color:#C6CCD8} strong{color:#EEF0EB} a{color:#96D2CA}
 hr{border-top-color:#232A36} td{border-color:#232A36} .meta{color:#97A0B1}
 }
 </style></head><body>
-<div class="meta">Nitevia · Effective 2026-06-25 · Last updated 2026-12-14</div>
+<div class="meta">Nitevia · Effective 2026-06-25 · Last updated 2026-12-21</div>
 <hr>
 <h2>The short version</h2>
 <p>Nitevia listens while you sleep and figures out what happened — snoring, coughing, restlessness. Every bit of that analysis runs on your device. We have no servers that store your recordings. We don't know who you are. We don't need to.</p>
-<p>Three things can leave your device, and none is about your sleep: anonymous usage data (which screens of the app are opened; you can turn it off in Settings), crash reports if you turn them on, and, if you turn on Weather on Home, your approximate location for the weather. All three are described in §9. A suggestion you choose to send from Settings leaves it too (§9).</p>
+<p>A few things can leave your device, and none is about your sleep: anonymous usage data (which screens of the app are opened; you can turn it off in Settings), crash reports if you turn them on, basic technical information sent to load the app's settings, and, if you turn on Weather on Home, your approximate location for the weather. They are described in §9, along with the app's update check. A suggestion you choose to send from Settings leaves it too (§9).</p>
 <hr>
 <h2>1. Data We Collect</h2>
 <p>Nitevia collects only what's needed to analyze your sleep:</p>
@@ -42,18 +42,18 @@ hr{border-top-color:#232A36} td{border-color:#232A36} .meta{color:#97A0B1}
 <li>Health records or medical data from other apps or services. If you turn on Settings → Health, Nitevia reads your heart rate, heart rate variability (HRV), sleep stages, blood oxygen, respiratory rate and breathing disturbances from Apple Health for the nights you record, and shows them in that night's report. They stay on your iPhone: Nitevia does not store them, write to Apple Health, or send them anywhere.</li>
 <li>Contacts, photos, or any other app's data (except a screenshot you choose to attach to a suggestion, §9)</li>
 <li>Advertising identifiers</li>
-<li>Anything about your nights in usage data: no audio, no sounds, no scores, no sleep or recording times, no factors, nothing you typed (the one exception, a short feedback note you choose to send, is described in §9)</li>
+<li>Anything about your nights in usage data: no audio, no sounds, no scores, no factors, nothing you typed (the one exception, a short feedback note you choose to send, is described in §9)</li>
 <li>Tracking across other apps or websites, or any advertising profile</li>
 </ul><hr>
 <h2>3. How We Store Your Data</h2>
 <p>All Nitevia data lives in your device's private app sandbox (iOS) or app-private storage (Android):</p>
 <ul><li><strong>Only Nitevia can read it.</strong> Other apps cannot access it.</li>
-<li><strong>Uninstalling deletes everything.</strong> No data persists after you remove the app.</li>
+<li><strong>Uninstalling deletes your data.</strong> Your nights, recordings and settings are removed with the app. The phone keeps only a small note of whether the first-run offer was already used, so it is not offered twice.</li>
 <li><strong>OS backups:</strong> if you have iCloud (iOS) or Google One (Android) backup enabled for apps, your device OS may include Nitevia's data in device-level backups. That backup is governed by Apple's or Google's privacy policy, not ours. You can exclude Nitevia from backups in your device settings.</li>
 </ul><hr>
 <h2>4. Sleep Factors You Record</h2>
 <p>Before a night you can tag what might have affected your sleep — caffeine, exercise, stress, and so on,
-chosen from a fixed list in the app. Factor selections are stored in app-private storage on your device.
+chosen from a list in the app or typed by you. Factor selections are stored in app-private storage on your device.
 They are never uploaded. They are used only to show you patterns across your own nights.</p>
 <p><strong>Deleting them.</strong> Deleting a night removes that night's factor selections.</p>
 <hr>
@@ -76,37 +76,39 @@ They are never uploaded. They are used only to show you patterns across your own
 <li><strong>Usage data.</strong> On unless you turn it off, in Settings → Share usage data. Independent of crash reports.</li>
 </ul><hr>
 <h2>8. Data Retention</h2>
-<p>You control how many nights Nitevia keeps. Choose in Settings → Saved records:</p>
+<p>You control how many nights Nitevia keeps. Choose in Settings → Keep recordings:</p>
 <ul><li><strong>Just the last night</strong> — only your most recent night is kept</li>
 <li><strong>5 nights</strong> · <strong>10 nights</strong> · <strong>20 nights</strong> — older nights are removed to free up space; your most recent nights are kept</li>
 <li><strong>Unlimited</strong> — nights stay until you delete them manually or uninstall the app</li>
-</ul><p>You can delete individual sessions or wipe all data at any time from Settings → Data Management.</p>
-<p>Anonymous usage data (§9) is kept by Google Analytics for 14 months from your last activity, then deleted.</p>
-<p>Suggestions you send (§9) are kept for up to 12 months, then deleted.</p>
+</ul><p>You can delete individual sessions or wipe all data at any time from Settings → Privacy &amp; data.</p>
+<p>Audio clips are kept for the time you choose in Settings → Keep clips. If your phone runs low on space, the oldest clips may be removed sooner; their nights stay. On the free plan, Nitevia keeps the last 7 nights and 7 days of clips.</p>
+<p><strong>Anonymous usage data and suggestions you send (§9):</strong> We keep this information only as long as we need it to improve the app.</p>
 <hr>
 <h2>9. Third-Party Services</h2>
 <p><strong>Crash diagnostics — opt-in, OFF by default</strong></p>
 <p>To help us fix bugs, Nitevia includes optional crash reporting. It is <strong>off by default</strong> and only sends anything if <strong>you turn it on</strong>. When enabled:</p>
-<ul><li><strong>What it collects:</strong> a stack trace (a technical log of what code was running at the moment of a crash), your device model, OS version, and app version.</li>
+<ul><li><strong>What it collects:</strong> a stack trace (a technical log of what code was running at the moment of a crash), your device model, OS version and app version, and technical details such as an installation identifier, free memory and, if usage data is on, the screens opened just before the crash.</li>
 <li><strong>What it does NOT collect:</strong> audio recordings, sleep sessions, sound event data, your Night Score, or any content you have recorded.</li>
 <li><strong>Who processes it:</strong> Firebase Crashlytics, operated by Google LLC.</li>
 <li><strong>Purpose:</strong> diagnosing and fixing crashes. Never used for advertising, profiling, or tracking.</li>
 </ul><p>You can turn crash reporting on or off at any time in Settings. When it is off, no data is sent.</p>
 <p><strong>Usage analytics — ON by default, you can turn it off</strong></p>
 <p>To understand which parts of the app are used and where people get stuck, Nitevia sends anonymous usage data:</p>
-<ul><li><strong>What it collects:</strong> which screens are opened; which pages of the first-run setup you move through, forward or back (never your answers on them); whether the microphone question and the reminder offer were answered yes or no (never the reminder's time); whether the plans page was shown or closed, which kind of plan (monthly, annual or lifetime) a purchase was started or completed for, and that a restore succeeded (no price and no payment details); that a recording was started, and that it ended and whether you ended it or something else did (not its length, and nothing it contains); your answer to our in-app "Do you like Nitevia?" question and, if you say no, which reason you picked from a fixed list.</li>
+<ul><li><strong>What it collects:</strong> which screens are opened; which pages of the first-run setup you move through, forward or back (never your answers on them); whether the microphone question and the reminder offer were answered yes or no (never the reminder's time); whether the plans page was shown or closed, whether the offer button was shown, which kind of plan a purchase was started or completed for, and that a restore succeeded (no payment details); that a recording was started, and that it ended and whether you ended it or something else did (nothing it contains); your answer to our in-app "Do you like Nitevia?" question and, if you say no, which reason you picked from a fixed list, and whether a rating was asked; which version of the first-run setup you saw; and your phone's text size setting. Like all usage data, each item carries the time it happened, so a recording's start and end times are part of it.</li>
 <li><strong>What the tool adds by itself:</strong> the app's version, your device model, OS version, language and approximate location (the country and city, worked out from your IP address, which is not stored), when the app was first opened, session counts and how long the app was open, that the app or the OS was updated, that the app was removed, and a random app-instance identifier that is created at install and ends when you delete the app.</li>
-<li><strong>What it does NOT collect:</strong> audio recordings, sounds, your Night Score, sleep or recording times and lengths, the factors you tag, your Sleep apnea risk check answers, or anything you type (except the feedback note below). No advertising identifier, and no tracking across other apps or websites.</li>
+<li><strong>What it does NOT collect:</strong> audio recordings, sounds, your Night Score, the factors you tag, your Sleep apnea risk check answers, or anything you type (except the feedback note below). No advertising identifier, and no tracking across other apps or websites.</li>
 <li><strong>Who processes it:</strong> Google Analytics for Firebase, operated by Google LLC.</li>
 <li><strong>Purpose:</strong> improving the app. Never used for advertising or profiling.</li>
 </ul><p>If you answer our in-app feedback question with "Something else" and type a short note (up to 100 characters), that note is sent with this usage data. Apart from a suggestion you choose to send (below), it is the only text you write that the app sends, and it is not sent if usage data is turned off. With usage data off, "Something else" opens the suggestion screen with your note in it instead, and nothing is sent unless you press Send there.</p>
 <p>You can turn it off at any time in Settings → Share usage data. Turning it off also deletes anything collected that had not been sent yet, and no usage data is sent after that.</p>
 <p><strong>Suggestions</strong></p>
-<p>If you send a suggestion from Settings, the text you type is stored with the app's version, platform and language, your device model and OS version, your region setting, your plan (free, trial or subscribed) and how many days you have used the app, and a screenshot if you attach one, in Google Firebase (Cloud Firestore), so we can read it. No account, device or analytics identifier is attached. Suggestions are kept for up to 12 months. Sending one is always your choice; the "Share usage data" switch does not change it.</p>
+<p>If you send a suggestion from Settings, the text you type is stored with the app's version, platform and language, your device model and OS version, your region setting, your plan (free, trial or subscribed) and how many days you have used the app, and a screenshot if you attach one, in Google Firebase (Cloud Firestore), so we can read it. No account, device or analytics identifier is attached. We keep this information only as long as we need it to improve the app. Sending one is always your choice; the "Share usage data" switch does not change it.</p>
 <p><strong>Weather on Home</strong></p>
 <p>If you turn on Weather on Home and allow location access, Nitevia sends your approximate location (rounded to about one kilometre) to a weather service to show the current weather: on iPhone to Apple Weather (WeatherKit), which also returns sunrise and sunset; on Android to MET Norway (the Norwegian Meteorological Institute, <code>api.met.no</code>), which receives the request directly from your phone, with your IP address as for any web request. On Android, sunrise and sunset are worked out on your phone. It asks at most once every 30 minutes while you use the app, and on iPhone once more when you start recording a night; never later in a recording and never in the background. Your location is not stored on your device. On iPhone, each recorded night keeps the outdoor pressure and temperature at its start, on your device only, for Insights; it is deleted with the night and by Delete all. Neither your location nor the weather is included in usage data. You can turn it off in Nitevia's settings, or remove location access in your phone's settings (iOS Settings, or Android's app settings), at any time.</p>
 <p><strong>Update check</strong></p>
-<p>When the app starts, it asks our server (<code>nitevia.iocar.app</code>) whether a newer version of Nitevia is required. The request contains nothing about you or your sleep: no account, no identifier, no recordings. Like any web request, the server sees your IP address and the app's standard user agent (on iPhone the app's name and build number and your iOS version; on Android the system's default, which names your Android version and device model). Our hosting provider may keep basic request data, such as the IP address, for a short time to run and protect the service. We do not use it for tracking or advertising.</p>
+<p>When the app starts, it asks our server (<code>nitevia.iocar.app</code>) whether a newer version of Nitevia is required. The request contains nothing about you or your sleep: no account, no identifier, no recordings. Like any web request, the server sees your IP address and the app's standard user agent (on iPhone the app's name and build number and the versions of the system's network and kernel components, from which your iOS version can be told; on Android the system's default, which names your Android version and device model). Our hosting provider may keep basic request data, such as the IP address, for a short time to run and protect the service. We do not use it for tracking or advertising.</p>
+<p><strong>App settings</strong></p>
+<p>We use a trusted service provider to load the app's settings, which involves an anonymous identifier and basic technical information about the app and device.</p>
 <p><strong>Subscriptions</strong></p>
 <p>Purchases and subscriptions are handled by Apple under your Apple ID on iPhone, and by Google Play under your Google account on Android. We do not receive your payment details.</p>
 <p><strong>This policy</strong></p>
@@ -121,9 +123,9 @@ removed, it says so plainly rather than reporting success.</p>
 The shared copy is stripped of recording metadata first.</p>
 
 <p><strong>Everyone:</strong></p>
-<p>You can delete all your data at any time from within the app (Settings → Data Management). Delete all data removes your nights, clips, reports, factor selections, the custom tags you typed, starred sounds, your Sleep apnea risk check answers and your answers from the first-run questions. Your settings (such as language and reminder time) are kept. Nights recorded on an Apple Watch are deleted with it once they are on your iPhone; a night the watch has not sent yet is deleted by removing the watch app (§6). Because your data lives only on your devices, deleting it there is complete deletion — nothing else to request.</p>
+<p>You can delete all your data at any time from within the app (Settings → Privacy &amp; data). Delete all data removes your nights, clips, reports, factor selections, the custom tags you typed, starred sounds, your Sleep apnea risk check answers and your answers from the first-run questions. Your settings (such as language and reminder time) are kept. Nights recorded on an Apple Watch are deleted with it once they are on your iPhone; a night the watch has not sent yet is deleted by removing the watch app (§6). Because your data lives only on your devices, deleting it there is complete deletion — nothing else to request.</p>
 <p><strong>European Economic Area and United Kingdom (GDPR / UK GDPR):</strong></p>
-<p>The app-instance identifier in usage data and, if crash diagnostics are enabled, device identifiers in crash reports may qualify as personal data under the GDPR. For that data you have rights to:</p>
+<p>The app-instance identifier in usage data, an anonymous identifier used to load the app's settings and, if crash diagnostics are enabled, device identifiers in crash reports may qualify as personal data under the GDPR. For that data you have rights to:</p>
 <ul><li>Access the data held about you</li>
 <li>Request correction or deletion</li>
 <li>Object to processing</li>
